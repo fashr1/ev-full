@@ -1,0 +1,87 @@
+[
+  {
+    "id": 1,
+    "name": "สถานีชาร์จเซ็นทรัลเวิลด์",
+    "address": "999/9 ถนนพระรามที่ 1 แขวงปทุมวัน เขตปทุมวัน กรุงเทพฯ",
+    "lat": 13.7465,
+    "lng": 100.5297,
+    "type": "DC Fast",
+    "price": 8,
+    "status": "available",
+    "connectors": [
+      "CCS2",
+      "CHAdeMO"
+    ],
+    "power": "150kW",
+    "description": "สถานีชาร์จระดับพรีเมียม ตั้งอยู่ในใจกลางเมือง เปิดให้บริการ 24 ชั่วโมง",
+    "amenities": [
+      "WiFi",
+      "ร้านกาแฟ",
+      "ที่จอดรถ",
+      "ห้องน้ำ"
+    ],
+    "images": [
+      "/api/placeholder/400/300",
+      "/api/placeholder/400/300"
+    ],
+    "rating": 4.5,
+    "reviews": 128,
+    "operatingHours": "24 ชั่วโมง"
+  },
+  {
+    "id": 2,
+    "name": "สถานีชาร์จเอ็มควอเทียร์",
+    "address": "22 ถนนพระรามที่ 4 แขวงคลองเตย เขตคลองเตย กรุงเทพฯ",
+    "lat": 13.7229,
+    "lng": 100.5687,
+    "type": "AC",
+    "price": 5,
+    "status": "occupied",
+    "connectors": [
+      "Type 2"
+    ],
+    "power": "22kW",
+    "description": "สถานีชาร์จในห้างสรรพสินค้า สะดวกสบาย มีที่จอดรถเพียงพอ",
+    "amenities": [
+      "WiFi",
+      "ร้านอาหาร",
+      "ที่จอดรถ"
+    ],
+    "images": [
+      "/api/placeholder/400/300"
+    ],
+    "rating": 4.2,
+    "reviews": 89,
+    "operatingHours": "10:00 - 22:00"
+  },
+  {
+    "id": 3,
+    "name": "สถานีชาร์จเดอะมอลล์บางกะปิ",
+    "address": "500 ถนนลาดพร้าว แขวงคลองจั่น เขตบางกะปิ กรุงเทพฯ",
+    "lat": 13.7651,
+    "lng": 100.6377,
+    "type": "DC Fast",
+    "price": 7,
+    "status": "available",
+    "connectors": [
+      "CCS2"
+    ],
+    "power": "50kW",
+    "description": "สถานีชาร์จในศูนย์การค้าใหญ่ มีบริการครบครัน",
+    "amenities": [
+      "WiFi",
+      "ร้านค้า",
+      "ที่จอดรถ",
+      "ห้องน้ำ",
+      "ร้านอาหาร"
+    ],
+    "images": [
+      "/api/placeholder/400/300",
+      "/api/placeholder/400/300",
+      "/api/placeholder/400/300"
+    ],
+    "rating": 4.7,
+    "reviews": 203,
+    "operatingHours": "10:00 - 22:00"
+  }
+]

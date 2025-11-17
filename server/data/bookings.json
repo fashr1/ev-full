@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "userId": 2,
+    "stationId": 1,
+    "date": "2024-01-15",
+    "startTime": "14:00",
+    "duration": 2,
+    "totalPrice": 16,
+    "status": "completed",
+    "createdAt": "2025-11-17T05:32:42.661Z"
+  },
+  {
+    "id": 2,
+    "userId": 2,
+    "stationId": 2,
+    "date": "2024-01-20",
+    "startTime": "10:00",
+    "duration": 3,
+    "totalPrice": 15,
+    "status": "upcoming",
+    "createdAt": "2025-11-17T05:32:42.663Z"
+  },
+  {
+    "id": 3,
+    "userId": 2,
+    "stationId": 1,
+    "date": "2024-01-25",
+    "startTime": "15:00",
+    "duration": 1,
+    "totalPrice": 8,
+    "status": "confirmed",
+    "createdAt": "2025-11-17T05:52:44.818Z"
+  }
+]
